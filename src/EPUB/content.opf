@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='utf-8'?>
+<package xmlns="http://www.idpf.org/2007/opf" unique-identifier="id" version="3.0" prefix="rendition: http://www.idpf.org/vocab/rendition/#">
+  <metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:opf="http://www.idpf.org/2007/opf">
+    <meta property="dcterms:modified">2026-06-13T22:55:57Z</meta>
+    <meta name="generator" content="Ebook-lib 0.19.0"/>
+    <dc:identifier id="id">20260613225557</dc:identifier>
+    <dc:title>आनन्द-शतक</dc:title>
+    <dc:language>ne</dc:language>
+    <dc:creator id="creator">लक्ष्मीप्रसाद देवकोटा</dc:creator>
+    <dc:date>2026-06-13T22:55:57Z</dc:date>
+    <dc:publisher>Sahityaras</dc:publisher>
+    <meta name="source_publisher" content="नेपाल राजकीय प्रज्ञा-प्रतिष्ठान (मैना)"></meta>
+    <meta name="source_edition" content="पहिलो"></meta>
+    <meta name="source_year" content="२०३९"></meta>
+    <meta name="source_isbn" content=""></meta>
+    <meta name="book_about" content="यो काव्य भुजङ्गप्रयात छन्दका द्रुततर नर्तनसँगै चतुष्पदीका रूपमा गीतिमय भई स्वच्छन्द किसिमले बगेको छ । प्रकृतिको शाश्वत मधुशालामा सौन्दर्यको मदिरा पिई-पिई आनन्दको निरन्तरताको अनुभव गर्ने खैयामेली कवि-चेतना यहाँ पनि प्रवाहित छ । यही परिप्रेक्ष्यमा उदयदेखि अस्तसम्मको प्राकृतिक उत्प्रेक्षण र जीवन-जगत्‌को सूक्ष्म पर्यवेक्षण गर्ने क्रममा यस काव्यमा देवकोटाको कल्पना-शक्तिले नवीन बेजोड भाव-बिम्बहरूको द्रुततर प्रक्षेपण गरेको छ र त्यो विलक्षण पनि छ । जीवन-जगत्‌को शाश्वत आनन्दमयताको यही विलक्षण अभिव्यक्ति नै यस काव्यको मूल प्राप्ति हो ।"></meta>
+    <meta name="book_genre" content="काव्य"></meta>
+    <meta name="book_slug" content="aananda-sataka"></meta>
+    <meta name="cover" content="cover-img"></meta>
+  </metadata>
+  <manifest>
+    <item href="styles/global.css" id="static_0" media-type="text/css"/>
+    <item href="images/cover.jpg" id="cover-img" media-type="image/jpeg" properties="cover-image"/>
+    <item href="cover.xhtml" id="cover" media-type="application/xhtml+xml"/>
+    <item href="text/coverpage.xhtml" id="chapter_0" media-type="application/xhtml+xml"/>
+    <item href="fonts/BhotoSerifDevanagari-VF.ttf" id="static_1" media-type="application/font-sfnt"/>
+    <item href="text/titlepage.xhtml" id="chapter_1" media-type="application/xhtml+xml"/>
+    <item href="images/saras_logo.png" id="static_2" media-type="image/png"/>
+    <item href="text/copyrightpage.xhtml" id="chapter_2" media-type="application/xhtml+xml"/>
+    <item href="text/tocpage.xhtml" id="chapter_3" media-type="application/xhtml+xml"/>
+    <item href="text/aananda-sataka-sampadakiya.xhtml" id="chapter_4" media-type="application/xhtml+xml"/>
+    <item href="text/aananda-sataka.xhtml" id="chapter_5" media-type="application/xhtml+xml"/>
+    <item href="toc.ncx" id="ncx" media-type="application/x-dtbncx+xml"/>
+    <item href="nav.xhtml" id="nav" media-type="application/xhtml+xml" properties="nav"/>
+  </manifest>
+  <spine toc="ncx">
+    <itemref idref="chapter_0"/>
+    <itemref idref="chapter_1"/>
+    <itemref idref="chapter_2"/>
+    <itemref idref="chapter_3"/>
+    <itemref idref="chapter_4"/>
+    <itemref idref="chapter_5"/>
+  </spine>
+</package>
